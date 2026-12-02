@@ -10,7 +10,7 @@
           "value": "(.*\\.)?managedjanitorial[a-z]*\\.info"
         }
       ],
-      "destination": "https://www.rainierfacilitysolutions.com/$1",
+      "destination": "https://rainierfacilitysolutions.com/$1",
       "permanent": false
     }
   ]
