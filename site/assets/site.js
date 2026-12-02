@@ -1,4 +1,15 @@
 // =====================================================================
+// Copy-site guard: managedjanitorial*.info relays this site under its own
+// address. Anyone who lands there is sent to the same page on the real site.
+// The address is built in pieces because the copy rewrites full addresses.
+// =====================================================================
+(function () {
+  if (!/(^|\.)managedjanitorial[a-z]*\.info$/i.test(location.hostname)) return;
+  var real = ['www', 'rainier' + 'facilitysolutions', 'com'].join('.');
+  location.replace('https://' + real + location.pathname + location.search + location.hash);
+})();
+
+// =====================================================================
 // Mobile nav toggle + dropdown tap-open + active-link highlighting
 // =====================================================================
 document.addEventListener('DOMContentLoaded', () => {
