@@ -29,7 +29,12 @@
       "permanent": true
     },
     {
-      "source": "/commercial-cleaning/bellevue-wa/:path*",
+      "source": "/commercial-cleaning/bellevue-wa/",
+      "destination": "/service-areas.html",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-cleaning/bellevue-wa/:path+",
       "destination": "/service-areas.html",
       "permanent": true
     },
@@ -39,7 +44,12 @@
       "permanent": true
     },
     {
-      "source": "/blog/post-construction-cleaning-checklist/:path*",
+      "source": "/blog/post-construction-cleaning-checklist/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post-construction-cleaning-checklist/:path+",
       "destination": "/blog/",
       "permanent": true
     },
@@ -49,7 +59,12 @@
       "permanent": true
     },
     {
-      "source": "/blog/emergency-clean-up-services/:path*",
+      "source": "/blog/emergency-clean-up-services/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/emergency-clean-up-services/:path+",
       "destination": "/blog/",
       "permanent": true
     },
@@ -59,7 +74,12 @@
       "permanent": true
     },
     {
-      "source": "/blog/eco-friendly-office-cleaning-services/:path*",
+      "source": "/blog/eco-friendly-office-cleaning-services/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/eco-friendly-office-cleaning-services/:path+",
       "destination": "/blog/",
       "permanent": true
     }
