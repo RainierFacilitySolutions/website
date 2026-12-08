@@ -95,9 +95,6 @@ window.RFS_WEBHOOKS = window.RFS_WEBHOOKS || {
             <option>Recurring janitorial</option>
             <option>Floor &amp; carpet care</option>
             <option>Exterior cleaning (windows / façade / awning)</option>
-            <option>Post-construction</option>
-            <option>One-time / deep clean</option>
-            <option>Emergency response</option>
             <option>Multi-site portfolio</option>
             <option>Not sure — help me decide</option>
           </select>

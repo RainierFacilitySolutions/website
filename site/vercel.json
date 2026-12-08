@@ -12,6 +12,56 @@
       ],
       "destination": "https://rainierfacilitysolutions.com/$1",
       "permanent": false
+    },
+    {
+      "source": "/services/post-construction.html",
+      "destination": "/services/janitorial.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/one-time-emergency.html",
+      "destination": "/services/janitorial.html",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-cleaning/bellevue-wa",
+      "destination": "/service-areas.html",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-cleaning/bellevue-wa/:path*",
+      "destination": "/service-areas.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post-construction-cleaning-checklist",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post-construction-cleaning-checklist/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/emergency-clean-up-services",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/emergency-clean-up-services/:path*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/eco-friendly-office-cleaning-services",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/eco-friendly-office-cleaning-services/:path*",
+      "destination": "/blog/",
+      "permanent": true
     }
   ]
 }
